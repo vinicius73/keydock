@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 
-ARG RUST_VERSION=1.95
+ARG RUST_VERSION=1.100
 ARG ALPINE_VERSION=3.21
 
 FROM rust:${RUST_VERSION}-alpine${ALPINE_VERSION} AS builder

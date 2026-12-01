@@ -173,7 +173,7 @@ enum ListFormat {
 }
 
 fn none_if_empty(s: Option<String>) -> Option<String> {
-    s.and_then(|v| if v.is_empty() { None } else { Some(v) })
+    s.filter(|v| !v.is_empty())
 }
 
 fn hash_api_key_or_fail(root_key: &SigningKey, raw: &str) -> Result<Vec<u8>, Response> {

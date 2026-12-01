@@ -16,7 +16,7 @@ members = [
 version = "1.0.0-rc.6"
 edition = "2024"
 license = "AGPL-3.0-only"
-rust-version = "1.90"
+rust-version = "1.100"
 
 [workspace.dependencies]
 anyhow = "1.0.105"
@@ -32,8 +32,8 @@ fjall = "3.1.13"
 futures-util = { version = "0.3.34", default-features = false, features = ["async-await", "alloc"] }
 hmac = { version = "0.13.0", features = ["zeroize"] }
 lexopt = "0.3.2"
-metrics = "0.24.6"
-metrics-exporter-prometheus = "0.18.3"
+metrics = "0.25.1"
+metrics-exporter-prometheus = "0.19.0"
 percent-encoding = "2.3.2"
 postcard = { version = "1.2.0", features = ["alloc"] }
 secrecy = { version = "0.10.3", features = ["serde"] }
@@ -42,7 +42,7 @@ serde_json = "1.0.154"
 serde_urlencoded = "0.7.1"
 sha2 = "0.11.3"
 subtle = "2.6.1"
-base64 = "0.22.1"
+base64 = "0.23.1"
 uuid = { version = "1.29.3", features = ["v4"] }
 tempfile = "3.27.0"
 thiserror = "2.0.21"
@@ -65,7 +65,7 @@ tokio = { version = "1.54.1", features = [
 tokio-util = { version = "0.7.20", default-features = false, features = ["rt"] }
 toml = "1.2.3"
 tower = { version = "0.5.3", features = ["util"] }
-tower-http = { version = "0.6.11", features = [
+tower-http = { version = "0.7.1", features = [
     "compression-gzip",
     "cors",
     "request-id",
@@ -75,8 +75,8 @@ tower-http = { version = "0.6.11", features = [
 ] }
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
-utoipa = { version = "5.5.0", features = ["axum_extras", "time"] }
-utoipa-swagger-ui = { version = "9.0.2", features = ["axum", "vendored"] }
+utoipa = { version = "6.0.0", features = ["axum_extras", "time"] }
+utoipa-swagger-ui = { version = "10.0.2", features = ["axum", "vendored"] }
 http-body-util = "0.1.5"
 
 # Internal crates (path dependencies; versions follow workspace.package)
@@ -91,6 +91,6 @@ keydock-usecase = { path = "crates/keydock-usecase" }
 
 # Dev / test
 pretty_assertions = "1.4.1"
-axum-test = { version = "20.1.0", features = ["pretty-assertions"] }
-rstest = "0.26.1"
-serial_test = "3.5.0"
+axum-test = { version = "21.1.0", features = ["pretty-assertions"] }
+rstest = "0.29.1"
+serial_test = "4.0.1"
