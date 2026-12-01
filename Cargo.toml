@@ -65,7 +65,7 @@ tokio = { version = "1.54.1", features = [
 tokio-util = { version = "0.7.20", default-features = false, features = ["rt"] }
 toml = "1.2.3"
 tower = { version = "0.5.3", features = ["util"] }
-tower-http = { version = "0.6.11", features = [
+tower-http = { version = "0.7.1", features = [
     "compression-gzip",
     "cors",
     "request-id",
