@@ -16,7 +16,7 @@ members = [
 version = "1.0.0-rc.6"
 edition = "2024"
 license = "AGPL-3.0-only"
-rust-version = "1.90"
+rust-version = "1.100"
 
 [workspace.dependencies]
 anyhow = "1.0.105"
