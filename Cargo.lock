@@ -1224,7 +1224,7 @@ dependencies = [
 
 [[package]]
 name = "keydock"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "anyhow",
  "axum",
@@ -1254,7 +1254,7 @@ dependencies = [
 
 [[package]]
 name = "keydock-config"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "lexopt",
  "pretty_assertions",
@@ -1270,7 +1270,7 @@ dependencies = [
 
 [[package]]
 name = "keydock-domain"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "bytes",
  "pretty_assertions",
@@ -1283,7 +1283,7 @@ dependencies = [
 
 [[package]]
 name = "keydock-fjall"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "bytes",
  "fjall",
@@ -1305,7 +1305,7 @@ dependencies = [
 
 [[package]]
 name = "keydock-http"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "axum",
  "axum-governor",
@@ -1338,7 +1338,7 @@ dependencies = [
 
 [[package]]
 name = "keydock-state"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "axum",
  "keydock-domain",
@@ -1349,14 +1349,14 @@ dependencies = [
 
 [[package]]
 name = "keydock-support"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "time",
 ]
 
 [[package]]
 name = "keydock-testkit"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "axum-test",
  "base64",
@@ -1380,7 +1380,7 @@ dependencies = [
 
 [[package]]
 name = "keydock-usecase"
-version = "1.0.0-rc.5"
+version = "1.0.0-rc.6"
 dependencies = [
  "base64",
  "bytes",
