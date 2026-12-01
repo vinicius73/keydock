@@ -93,4 +93,4 @@ keydock-usecase = { path = "crates/keydock-usecase" }
 pretty_assertions = "1.4.1"
 axum-test = { version = "20.1.0", features = ["pretty-assertions"] }
 rstest = "0.26.1"
-serial_test = "3.5.0"
+serial_test = "4.0.1"
